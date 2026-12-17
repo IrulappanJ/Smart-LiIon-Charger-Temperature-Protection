@@ -67,37 +67,27 @@ Design activities include:
 - PCB routing.
 - 3D PCB visualization.
 
-## 6. Project Gallery
 
-### Circuit Schematic
-Complete circuit showing the three functional blocks.
-
-### PCB Layout
-PCB component placement and routing design.
-
-### 3D PCB Model
-Three-dimensional visualization of the designed PCB.
-
-## 7. Software and Tools
+## 6. Software and Tools
 
 - **KiCad EDA** – Schematic and PCB design.
 - **PCB Editor** – Component placement and routing.
 - **3D Viewer** – PCB visualization.
 
-## 8. Project Status
+## 7. Project Status
 
 **PCB Design: Completed**
 
 Hardware fabrication and functional validation: Pending.
 
-## 9. Applications
+## 8. Applications
 
 - Li-ion battery charging systems.
 - Battery monitoring applications.
 - Temperature-aware charging system development.
 - Electronics and PCB design projects.
 
-## 10. Author
+## 9. Author
 
 **Irulappan J**
 
